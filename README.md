@@ -1,10 +1,10 @@
-# 🛡️ Arthur Braga | Cybersecurity & Purple Team Operations
+# 🛡️ Arthur Braga | Cybersecurity & Blue Team Operations
 > **Defesa Cibernética | Pentesting | Análise de Vulnerabilidades**
 
 ## 🕵️ Sobre Mim
 Olá! Sou o **Arthur**, um entusiasta de tecnologia de 25 anos focado em **Segurança Cibernética**.
 
-* 🛡️ **Foco Atual:** Graduando em **Segurança Cibernética** (Uniasselvi) com foco em **Purple Team**.
+* 🛡️ **Foco Atual:** Graduando em **Segurança Cibernética** (Uniasselvi) com foco em **Blue Team**.
 * 🔬 **Background Científico:** Sou **Biomédico** com **Pós-graduação em Hematologia**, trazendo rigor analítico e atenção aos detalhes para a área tech.
 * 🚀 **Experiência Única:** Colaborador no programa **IASC/NASA**, atuando na detecção e monitoramento de asteroides.
 * 🎯 **Objetivo:** Proporcionar uma vida melhor para minha família através da tecnologia, construindo defesas digitais impenetráveis.
@@ -36,9 +36,9 @@ Documentação técnica de cenários reais de simulação de adversários e prot
 ## 🛠️ Stack Técnica
 | Área | Ferramentas / Protocolos |
 | :--- | :--- |
-| **Ofensivo (Red)** | Nmap, Metasploit, OWASP ZAP, Google Dorks, OSINT |
+| **Ofensivo (Red)** | Nmap, OSINT |
 | **Defensivo (Blue)** | Wireshark, Auditpol, Event Viewer, Windows Firewall |
-| **Sistemas** | KaliLinux, Ubuntu, Windows Server, PowerShell |
+| **Sistemas** | KaliLinux, Ubuntu, PowerShell |
 | **Redes** | TCP/IP, DNS, SSL/TLS, Protocolos de Aplicação |
 
 ---
