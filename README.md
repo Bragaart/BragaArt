@@ -21,11 +21,14 @@ Profissional em transição para **GRC (Governança, Riscos e Conformidade)**, g
 Portfólio de políticas com escopo, responsabilidades, exceções e revisão.
 - **Política de Senhas e MFA:** ISO/IEC 27001, NIST SP 800-63B-4 e LGPD.
 
-### [Cybersecurity-Labs](https://github.com/Bragaart/CYBERSECURITY-OPERATIONS-CENTER-SOC-SIMULATION-LAB)
+### [Cybersecurity-Labs](https://github.com/Bragaart/Cybersecurity-Labs)
 Laboratórios aplicados para fundamentar análise de risco e validação de controles:
 - **Avaliação de Exposição:** Reconhecimento de rede (Nmap) e varredura web (OWASP ZAP) para priorização de falhas.
 - **Monitoramento e Auditoria:** Análise de logs, detecção de força bruta e hardening em Windows.
 - **Integridade de Evidências:** Validação de arquivos com hashing (SHA256) e registro de cenários de resposta.
+
+### [Simulador de SOC](https://github.com/Bragaart/CYBERSECURITY-OPERATIONS-CENTER-SOC-SIMULATION-LAB)
+Base técnica em triagem de alertas, severidade e impacto ao negócio.
 
 > *Em evolução:* documentação de mapeamento de controles e matrizes de risco em formato de portfólio.
 
