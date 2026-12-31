@@ -43,11 +43,11 @@ Laboratórios aplicados para fundamentar análise de risco e validação de cont
 
 <div align="center">
   <h2>🎓 Cursos e Certificados em Destaque</h2>
-  <a href="https://www.credly.com/earner/earned/badge/87f0ca12-9e74-4d85-9aed-18859d2195e3">
-    <img src="https://img.shields.io/badge/CISCO-Curso%20CyberOps%20Associate-049fd9?style=for-the-badge&logo=cisco&logoColor=white" width="300">
+  <a href="https://www.coursera.org/account/accomplishments/verify/7T5LZ0BW3VF1">
+    <img src="https://img.shields.io/badge/Johns%20Hopkins-Healthcare%20Data%20Security%2C%20Privacy%20%26%20Compliance-002D72?style=for-the-badge&logo=coursera&logoColor=white" alt="Healthcare Data Security, Privacy, and Compliance - Johns Hopkins University">
   </a>
-  <p><i>Base em monitoramento, análise de eventos e resposta a incidentes.</i></p>
-  <p><b>Healthcare Data Security, Privacy, and Compliance</b><br>Course Certificate, Johns Hopkins University</p>
+  <p><i>Course Certificate: segurança de dados, privacidade e conformidade.</i></p>
+  <p>Também: <a href="https://www.credly.com/earner/earned/badge/87f0ca12-9e74-4d85-9aed-18859d2195e3">Curso CyberOps Associate (Cisco Networking Academy)</a></p>
 </div>
 
 ## 📊 Atividade no GitHub
