@@ -6,7 +6,7 @@ Profissional em transição para **GRC (Governança, Riscos e Conformidade)**, g
 
 - 🔬 **Rigor Analítico:** Biomédico com pós-graduação em Hematologia — trago cultura de documentação, rastreabilidade e análise de evidências para auditorias e gestão de riscos.
 - 🚀 **Experiência Científica:** Colaborador no programa **IASC/NASA** (detecção e monitoramento de asteroides), com foco em método e registro técnico.
-- 🛡️ **Base Técnica:** Certificação **Cisco CyberOps Associate** e vivência prática em monitoramento, triagem de logs e avaliação de vulnerabilidades.
+- 🛡️ **Base Técnica:** Curso **CyberOps Associate** (Cisco Networking Academy) e vivência prática em monitoramento, triagem de logs e avaliação de vulnerabilidades.
 - 🎯 **Objetivo:** Estruturar controles, reduzir exposição a riscos e apoiar decisões de negócio com clareza.
 
 ### 🌐 Idiomas
@@ -17,13 +17,17 @@ Profissional em transição para **GRC (Governança, Riscos e Conformidade)**, g
 ---
 
 ## 📁 Projetos e Evidências Práticas
+### 🛡️ [Políticas de Segurança | GRC](https://github.com/Bragaart/Politicas-de-Seguranca-GRC)
+Portfólio de políticas com escopo, responsabilidades, exceções e revisão.
+- **Política de Senhas e MFA:** ISO/IEC 27001, NIST SP 800-63B-4 e LGPD.
+
 ### [Cybersecurity-Labs](https://github.com/Bragaart/CYBERSECURITY-OPERATIONS-CENTER-SOC-SIMULATION-LAB)
 Laboratórios aplicados para fundamentar análise de risco e validação de controles:
 - **Avaliação de Exposição:** Reconhecimento de rede (Nmap) e varredura web (OWASP ZAP) para priorização de falhas.
 - **Monitoramento e Auditoria:** Análise de logs, detecção de força bruta e hardening em Windows.
 - **Integridade de Evidências:** Validação de arquivos com hashing (SHA256) e registro de cenários de resposta.
 
-> *Em evolução:* documentação de mapeamento de controles, políticas internas e matrizes de risco em formato de portfólio.
+> *Em evolução:* documentação de mapeamento de controles e matrizes de risco em formato de portfólio.
 
 ---
 
@@ -38,11 +42,12 @@ Laboratórios aplicados para fundamentar análise de risco e validação de cont
 ---
 
 <div align="center">
-  <h2>🎓 Certificações em Destaque</h2>
+  <h2>🎓 Cursos e Certificados em Destaque</h2>
   <a href="https://www.credly.com/earner/earned/badge/87f0ca12-9e74-4d85-9aed-18859d2195e3">
-    <img src="https://img.shields.io/badge/CISCO-CyberOps%20Associate-049fd9?style=for-the-badge&logo=cisco&logoColor=white" width="300">
+    <img src="https://img.shields.io/badge/CISCO-Curso%20CyberOps%20Associate-049fd9?style=for-the-badge&logo=cisco&logoColor=white" width="300">
   </a>
   <p><i>Base em monitoramento, análise de eventos e resposta a incidentes.</i></p>
+  <p><b>Healthcare Data Security, Privacy, and Compliance</b><br>Course Certificate, Johns Hopkins University</p>
 </div>
 
 ## 📊 Atividade no GitHub
